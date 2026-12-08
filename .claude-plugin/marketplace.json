@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "illescasdaniel",
+  "owner": {
+    "name": "Daniel Illescas Romero",
+    "url": "https://github.com/illescasDaniel"
+  },
+  "metadata": {
+    "description": "Daniel Illescas Romero's Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "sdd-2",
+      "source": {
+        "source": "github",
+        "repo": "illescasDaniel/sdd-2-skill"
+      },
+      "description": "Spec-driven development with one approval: a FigCraft or Mermaid design, spec and architecture approved once, then a test-first build and two fresh reviewers. Includes FigCraft's headless MCP server.",
+      "author": {
+        "name": "Daniel Illescas Romero"
+      },
+      "homepage": "https://github.com/illescasDaniel/sdd-2-skill",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "spec-driven-development",
+        "figcraft",
+        "design",
+        "mcp"
+      ]
+    }
+  ]
+}
