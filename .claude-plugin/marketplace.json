@@ -28,6 +28,26 @@
         "design",
         "mcp"
       ]
+    },
+    {
+      "name": "parchment-ink",
+      "source": {
+        "source": "github",
+        "repo": "illescasDaniel/parchment-ink-claude-theme"
+      },
+      "description": "Flexoki-inspired theme for the Claude desktop app: warm parchment with black ink by day, ink-black with soft white text by night, plus a slow animated parchment backdrop.",
+      "author": {
+        "name": "Daniel Illescas Romero"
+      },
+      "homepage": "https://github.com/illescasDaniel/parchment-ink-claude-theme",
+      "license": "MIT",
+      "category": "theme",
+      "keywords": [
+        "theme",
+        "desktop",
+        "parchment",
+        "flexoki"
+      ]
     }
   ]
 }

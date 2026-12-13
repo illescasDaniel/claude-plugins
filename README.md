@@ -5,6 +5,7 @@ Daniel Illescas Romero's plugins for [Claude Code](https://claude.com/claude-cod
 | Plugin | What it does |
 |---|---|
 | [sdd-2](https://github.com/illescasDaniel/sdd-2-skill) | Spec-driven development with one approval: design (FigCraft or Mermaid), spec and architecture approved once, then a test-first build and two fresh reviewers. Includes FigCraft's headless MCP server. |
+| [parchment-ink](https://github.com/illescasDaniel/parchment-ink-claude-theme) | Flexoki-inspired theme for the Claude desktop app: warm parchment by day, ink-black by night, with a slow animated backdrop. |
 
 ## Install
 
@@ -13,6 +14,7 @@ In Claude Code:
 ```
 /plugin marketplace add illescasDaniel/claude-plugins
 /plugin install sdd-2@illescasdaniel
+/plugin install parchment-ink@illescasdaniel
 ```
 
 Or from a shell:
